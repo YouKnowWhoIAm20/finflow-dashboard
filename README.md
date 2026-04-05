@@ -2,7 +2,7 @@
 
 > A clean, modern, and highly polished finance dashboard built as a frontend engineering evaluation submission. Designed to feel like a real SaaS product.
 
-**Live Demo:** [https://finflow-dashboard.vercel.app](https://finflow-dashboard.vercel.app) ← _replace with your Vercel URL after deploy_
+**Live Demo:** [https://finflow-dashboard-three.vercel.app](https://finflow-dashboard-three.vercel.app)
 
 ---
 
@@ -176,7 +176,14 @@ All data is seeded on first load and persisted to localStorage — clearing brow
 
 ## Screenshots
 
-_Add screenshots here after deploying_
+### Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### Transactions
+![Transactions](./screenshots/transactions.png)
+
+### Insights
+![Insights](./screenshots/insights.png)
 
 ---
 
